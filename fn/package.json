@@ -1,0 +1,35 @@
+{
+  "name": "shakashaka User Interface", 
+  "description": "This UI allows the user to interact with the shakashake search engine", 
+  "keywords": ["search", "engine", "Rwanda", "nextjs"], 
+  "version": "0.1.0", 
+  "author": "Bryan Murasira", 
+  "private": true, 
+  "license": "MIS", 
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bryan936M/shakashaka.git"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@12.29.0"
+}
