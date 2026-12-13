@@ -1,18 +1,20 @@
 # imports
-from typing import TypedDict
-
 from langgraph.graph import END, START, StateGraph
 
-
-# Declare a messagestate object
-class MessageState(TypedDict):
-    message: str
+from search_agent.utils.state import MessageState
 
 
 # Setup a node func
 def generate_web_query(state: MessageState) -> MessageState:
     """3 keyword searches for live, messy web articles"""
-    return MessageState(message="Bryan Murasira, Software Engineer, Evolve Ltd.")
+    return {
+        "query": "What is PDF format?",
+        "client": {
+            "first_name": "Bryan", 
+            "last_name": "Murasira", 
+            "location": None
+        },
+    }
 
 
 # Declare a graph object
