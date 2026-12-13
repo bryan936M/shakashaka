@@ -7,10 +7,21 @@ authors = [
     { name = "Bryan Murasira", email = "84919967+bryan936M@users.noreply.github.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.6.0",
+    "langchain-openai>=1.8.9",
+    "langgraph>=1.3.3",
+    "langgraph-cli[inmem]>=0.5.1",
+    "pydantic>=2.14.4",
+]
 
 [project.scripts]
 shashaka-backend = "shashaka_backend:main"
+
+[tool.uv.build-backend]
+module-name = "search_agent"
+module-root = ""
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]
